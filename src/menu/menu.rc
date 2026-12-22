@@ -23,7 +23,7 @@ BEGIN
             VALUE "FileDescription", "AddToTarGz context menu"
             VALUE "FileVersion", ATG_VERSION_STRING
             VALUE "InternalName", "targz_context"
-            VALUE "LegalCopyright", "Copyright (C) 2025-2026 PlexPixel. GPLv3."
+            VALUE "LegalCopyright", "Copyright (C) 2025-2026 PlexPixel. All rights reserved."
             VALUE "OriginalFilename", "targz_context.dll"
             VALUE "ProductName", "AddToTarGz"
             VALUE "ProductVersion", ATG_VERSION_STRING

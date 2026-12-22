@@ -66,7 +66,7 @@ BEGIN
             VALUE "FileDescription", "AddToTarGz tray icon and settings"
             VALUE "FileVersion", ATG_VERSION_STRING
             VALUE "InternalName", "AddToTarGzTray"
-            VALUE "LegalCopyright", "Copyright (C) 2025-2026 PlexPixel. GPLv3."
+            VALUE "LegalCopyright", "Copyright (C) 2025-2026 PlexPixel. All rights reserved."
             VALUE "OriginalFilename", "AddToTarGzTray.exe"
             VALUE "ProductName", "AddToTarGz"
             VALUE "ProductVersion", ATG_VERSION_STRING

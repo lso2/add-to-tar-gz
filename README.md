@@ -5,7 +5,7 @@
 ![UI](https://img.shields.io/badge/UI-Win32-1f6feb.svg)
 ![Engine](https://img.shields.io/badge/Engine-7--Zip%2026.06-555555.svg)
 ![Version](https://img.shields.io/badge/Version-2.0.0-success.svg)
-![License](https://img.shields.io/badge/License-GPLv3-orange.svg)
+![License](https://img.shields.io/badge/License-Source--available-blue.svg)
 
 One-click tar.gz for Windows File Explorer. Right-clicking any file or folder opens an **AddToTarGz** submenu with **Add to "name.tar.gz"**, and right-clicking any `.tar.gz` or `.tgz` opens it with **Extract here**, **Extract to "name\\"** and **Extract to...**. Every job is run by the bundled 7-Zip in the background with no console window, an existing file or folder is never overwritten, and 7-Zip's own messages appear when a job does not finish. The extension (`.tar.gz` or `.tgz`), the compression level and the menu entries are set in a settings window and from a tray icon. The install is per user, with no administrator rights and nothing else to install.
 
@@ -195,7 +195,7 @@ Every installed file and registry entry is per user:
 │   ├── targz_context.dll    # Explorer menu handler
 │   ├── 7za.exe              # 7-Zip 26.06 console program
 │   └── 7-Zip License.txt    # 7-Zip's license
-├── LICENSE.txt              # GNU GPLv3
+├── LICENSE.txt              # License
 └── unins000.exe / .dat      # Inno Setup uninstaller
 
 Start menu\Programs\AddToTarGz Settings   # Shortcut to the settings window
@@ -301,7 +301,7 @@ add-to-tar-gz/
 ├── build.ps1                    # Build script (newest Visual Studio)
 ├── Installer.iss                # Inno Setup per-user installer
 ├── CHANGELOG.md                 # Version history
-├── LICENSE                      # GNU GPLv3
+├── LICENSE                      # License
 ├── icon/
 │   ├── tgz.ico                  # Icon for the menu, the tray, the exes and the uninstall entry
 │   └── github-mark.png          # GitHub's mark for the settings footer
@@ -373,6 +373,8 @@ add-to-tar-gz/
 
 ## Contributing
 
+Pull requests are welcome. Contributed code becomes part of AddToTarGz and belongs to PlexPixel. [CONTRIBUTING.md](.github/CONTRIBUTING.md) has the terms.
+
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/amazing-feature`)
 3. Make your changes (keep to documented Win32 and COM, C++17, and the v145 toolset)
@@ -387,7 +389,14 @@ PlexPixel ([plexpixel.com](https://plexpixel.com))
 
 ## License
 
-GPLv3, see the [LICENSE](LICENSE) file for details.
+Copyright (C) 2025-2026 PlexPixel
+
+AddToTarGz is source-available under the PlexPixel Community License 1.0. The full text is in [LICENSE](LICENSE), and it is the text that applies.
+
+- **Allowed:** using AddToTarGz for free at home and at work, reading the code, building it unmodified, changing a copy for your own personal, non-work use as one person, and forking it to send a pull request.
+- **Not allowed:** using a changed copy for work, publishing, sharing, renaming or selling a copy or a modified version, publishing patches or prompts that make one, using the code in another product, and using AI to turn the code into another product.
+
+The AddToTarGz and PlexPixel names and logos are not licensed.
 
 The bundled `7za.exe` is 7-Zip by Igor Pavlov, under the GNU LGPL with parts under the BSD 3-clause and 2-clause licenses. Its license text is installed as `7-Zip License.txt`, and the source code is at [7-zip.org](https://www.7-zip.org/).
 

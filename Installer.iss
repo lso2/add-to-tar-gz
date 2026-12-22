@@ -43,6 +43,8 @@ OutputBaseFilename=AddToTarGzSetup-{#MyAppVersion}
 Compression=lzma2
 SolidCompression=yes
 WizardStyle=modern
+; Setup continues only after the license is accepted.
+LicenseFile=LICENSE
 ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
 ; Setup closes no program except the tray app (CloseTrayApp), and [Run] starts the new one.
@@ -86,6 +88,12 @@ Filename: "{app}\{#BuildFolder}\{#MyTrayExe}"; Parameters: "--tray"; Flags: nowa
 Filename: "{app}\{#BuildFolder}\{#MyTrayExe}"; Parameters: "--settings"; Description: "Open AddToTarGz Settings"; Flags: postinstall nowait skipifsilent
 
 [Code]
+// The license page opens with nothing agreed to, on a first install and on an upgrade.
+procedure InitializeWizard;
+begin
+  WizardForm.LicenseNotAcceptedRadio.Checked := True;
+end;
+
 const
   WM_CLOSE = $0010;
   RunKey = 'Software\Microsoft\Windows\CurrentVersion\Run';
