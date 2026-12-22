@@ -214,8 +214,8 @@ bool OnFooterCommand(HWND dialog, WORD id)
     }
 }
 
-// The link of the Claude Folders organizer footer: GitHub's mark and the text in the dialog's text color, both in
-// the link color while the pointer is over them, never underlined.
+// Draws the GitHub link: the mark and the text in the dialog's text color, both in the link color while the pointer
+// is over them, never underlined.
 bool OnFooterDrawItem(const DRAWITEMSTRUCT& item)
 {
     if (item.CtlType != ODT_BUTTON || item.CtlID != IDC_GITHUB) {
