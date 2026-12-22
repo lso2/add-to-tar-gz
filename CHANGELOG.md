@@ -1,5 +1,10 @@
 # Changelog
 
+## [2.0.1] - 2026-12-22
+
+### Changed
+- Removed the build folder path from the program files.
+
 ## [2.0.0] - 2026-11-14
 
 ### Added

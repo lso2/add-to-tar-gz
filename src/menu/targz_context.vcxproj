@@ -51,6 +51,8 @@
     </ResourceCompile>
     <Link>
       <SubSystem>Windows</SubSystem>
+      <!-- The binary has the file name of its PDB only, without a folder. -->
+      <AdditionalOptions>/PDBALTPATH:%_PDB% %(AdditionalOptions)</AdditionalOptions>
       <ModuleDefinitionFile>targz_context.def</ModuleDefinitionFile>
       <AdditionalDependencies>uxtheme.lib;%(AdditionalDependencies)</AdditionalDependencies>
     </Link>

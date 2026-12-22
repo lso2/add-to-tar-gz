@@ -52,6 +52,8 @@
     </ResourceCompile>
     <Link>
       <SubSystem>Windows</SubSystem>
+      <!-- The binary has the file name of its PDB only, without a folder. -->
+      <AdditionalOptions>/PDBALTPATH:%_PDB% %(AdditionalOptions)</AdditionalOptions>
       <AdditionalDependencies>comctl32.lib;%(AdditionalDependencies)</AdditionalDependencies>
     </Link>
   </ItemDefinitionGroup>

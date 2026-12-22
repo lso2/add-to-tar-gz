@@ -4,7 +4,7 @@
 ![C++](https://img.shields.io/badge/C%2B%2B-17-00599C.svg?logo=cplusplus&logoColor=white)
 ![UI](https://img.shields.io/badge/UI-Win32-1f6feb.svg)
 ![Engine](https://img.shields.io/badge/Engine-7--Zip%2026.06-555555.svg)
-![Version](https://img.shields.io/badge/Version-2.0.0-success.svg)
+![Version](https://img.shields.io/badge/Version-2.0.1-success.svg)
 ![License](https://img.shields.io/badge/License-Source--available-blue.svg)
 
 One-click tar.gz for Windows File Explorer. Right-clicking any file or folder opens an **AddToTarGz** submenu with **Add to "name.tar.gz"**, and right-clicking any `.tar.gz` or `.tgz` opens it with **Extract here**, **Extract to "name\\"** and **Extract to...**. Every job is run by the bundled 7-Zip in the background with no console window, an existing file or folder is never overwritten, and 7-Zip's own messages appear when a job does not finish. The extension (`.tar.gz` or `.tgz`), the compression level and the menu entries are set in a settings window and from a tray icon. The install is per user, with no administrator rights and nothing else to install.
